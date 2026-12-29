@@ -3,7 +3,7 @@
 **SNU AZIT × SNAAC 더비기닝 아이디어톤 #3 · 우수상**  
 2026.12.28–29 · 아이디어오션 트랙 · 5조 Unbound
 
-[발표 자료 보기 (PDF, 15쪽)](materials/Unbound.pdf)　·　[수상 사진](materials/award.jpg)
+[발표 자료 보기 (PDF, 15쪽)](materials/Unbound.pdf)　·　[수상 사진](materials/award.jpg)　·　[팀 활동 기록 (Notion)](https://app.notion.com/p/SNU-AZIT-SNAAC-The-Beginning-Ideathon-5-Unbound-4441fd74b51f80328c65ca364a38ddd4?source=copy_link)
 
 ## 만들기 전에 먼저 움직여 보는 설계
 
